@@ -43,7 +43,7 @@ Is where the crate is on version `0.2.0` and generated with a schema of `3.1.0`.
 In order to actually do a full test you'll need a Minecraft server to connect to which  
 can respond accordingly to the version the schema was generated it / is compatible with.  
 
-```toml
+```properties
 # server.properties
 management-server-enabled=true
 management-server-host=localhost
